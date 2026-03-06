@@ -1,0 +1,6 @@
+.env
+*.exe
+main.exe
+.idea/
+.vscode/
+.DS_Store
